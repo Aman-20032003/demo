@@ -1,1 +1,5 @@
-same for merge
+<<<<<<< 
+=======
+git change
+
+>>>>>>> b
